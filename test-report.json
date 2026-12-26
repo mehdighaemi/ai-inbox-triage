@@ -1,0 +1,71 @@
+{
+ "python_tests": {
+  "passed": 82,
+  "total": 82,
+  "suites": [
+   {
+    "suite": "unit",
+    "passed": 43,
+    "total": 43,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 0.11,
+    "output_tail": "...........................................\n----------------------------------------------------------------------\nRan 43 tests in 0.112s\n\nOK\n"
+   },
+   {
+    "suite": "integration",
+    "passed": 20,
+    "total": 20,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 1.59,
+    "output_tail": "....................\n----------------------------------------------------------------------\nRan 20 tests in 1.586s\n\nOK\n"
+   },
+   {
+    "suite": "failure",
+    "passed": 18,
+    "total": 18,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 2.47,
+    "output_tail": "..................\n----------------------------------------------------------------------\nRan 18 tests in 2.469s\n\nOK\n"
+   },
+   {
+    "suite": "load",
+    "passed": 1,
+    "total": 1,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 3.25,
+    "output_tail": ".\n----------------------------------------------------------------------\nRan 1 test in 3.253s\n\nOK\n"
+   }
+  ]
+ },
+ "code_node_js": {
+  "passed": 74,
+  "total": 74,
+  "exit_code": 0,
+  "line": "Code-node cases: 74/74 passed",
+  "stderr_tail": ""
+ },
+ "load": {
+  "requests": 240,
+  "clients": 20,
+  "errors": 0,
+  "awaiting_approval": 240,
+  "req_per_s": 76.1,
+  "p50_ms": 36.2,
+  "p95_ms": 1087.6,
+  "p99_ms": 2102.9
+ },
+ "keyword_simulation": {
+  "n": 36,
+  "category_correct": 33,
+  "priority_correct": 35,
+  "exact_correct": 33,
+  "category_pct": 91.7,
+  "priority_pct": 97.2,
+  "note": "Keyword-rule simulation only. NOT a live Claude test; says nothing about Claude accuracy."
+ },
+ "environment": "Local mocks only; n8n/docker not available on this machine (checked). Live Claude / n8n / Telegram / Sheets were NOT tested (no accounts/keys)."
+}

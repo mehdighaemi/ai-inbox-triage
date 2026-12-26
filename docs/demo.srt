@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:07,823
+Fully automatic AI replies are risky. A model can invent a price, promise a refund, or follow hidden instructions.
+
+2
+00:00:07,823 --> 00:00:18,798
+So this workflow automates sorting and drafting, and keeps a human as the only sender. Messages are authenticated, deduplicated, redacted, and screened for prompt injection.
+
+3
+00:00:18,798 --> 00:00:30,384
+Claude classifies and drafts, but code decides: a strict JSON contract, a confidence threshold of zero point seven, and a draft safety scan that reads Persian digits.
+
+4
+00:00:30,384 --> 00:00:40,071
+Doubtful spam is never auto-deleted. Low confidence or suspected injection goes to a human queue. Only confident spam is logged without a reply.
+
+5
+00:00:40,071 --> 00:00:50,267
+Clean drafts arrive in Telegram with Approve, Edit, and Reject. Edit rewrites, re-scans, and re-shows the draft. A send claim blocks duplicates.
+
+6
+00:00:50,267 --> 00:00:58,191
+When a service fails, retries with backoff, a fallback queue, and a dead-letter queue keep every message accounted for.
+
+7
+00:00:58,191 --> 00:01:12,285
+Three n8n workflow JSON files, live import not yet tested, plus a tested local reference with eighty-two tests. Connect your inbox, sheet, Telegram, and Claude key: drafted by AI, sent by a human.

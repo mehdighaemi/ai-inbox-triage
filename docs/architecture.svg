@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<rect width="1280" height="720" fill="#0b1220"/>
+<text x="64" y="66" font-family="sans-serif" font-size="19" font-weight="bold" fill="#2dd4bf">AI INBOX TRIAGE</text>
+<text x="64" y="116" font-family="sans-serif" font-size="44" font-weight="bold" fill="#f1f5f9">Architecture: AI drafts, human sends</text>
+<rect x="64" y="190" width="236" height="140" rx="18" fill="#131e33" stroke="#38bdf8" stroke-width="2"/>
+<text x="90" y="232" font-family="sans-serif" font-size="22" font-weight="bold" fill="#f1f5f9">1  INBOX + AUTH</text>
+<text x="90" y="272" font-family="sans-serif" font-size="19" fill="#94a3b8">Channel adapter</text>
+<text x="90" y="301" font-family="sans-serif" font-size="19" fill="#94a3b8">Header Auth ON</text>
+<text x="90" y="330" font-family="sans-serif" font-size="19" fill="#94a3b8">202 / 200 / 400 / 503</text>
+<rect x="340" y="190" width="236" height="140" rx="18" fill="#131e33" stroke="#2dd4bf" stroke-width="2"/>
+<text x="366" y="232" font-family="sans-serif" font-size="22" font-weight="bold" fill="#f1f5f9">2  VALIDATE</text>
+<text x="366" y="272" font-family="sans-serif" font-size="19" fill="#94a3b8">Dedupe message_key</text>
+<text x="366" y="301" font-family="sans-serif" font-size="19" fill="#94a3b8">PII redaction*</text>
+<text x="366" y="330" font-family="sans-serif" font-size="19" fill="#94a3b8">Injection pre-screen</text>
+<rect x="616" y="190" width="236" height="140" rx="18" fill="#131e33" stroke="#2dd4bf" stroke-width="2"/>
+<text x="642" y="232" font-family="sans-serif" font-size="22" font-weight="bold" fill="#f1f5f9">3  CLAUDE</text>
+<text x="642" y="272" font-family="sans-serif" font-size="19" fill="#94a3b8">Classify + draft</text>
+<text x="642" y="301" font-family="sans-serif" font-size="19" fill="#94a3b8">Untrusted = data</text>
+<text x="642" y="330" font-family="sans-serif" font-size="19" fill="#94a3b8">Strict JSON contract</text>
+<rect x="892" y="190" width="324" height="140" rx="18" fill="#131e33" stroke="#fbbf24" stroke-width="2"/>
+<text x="918" y="232" font-family="sans-serif" font-size="22" font-weight="bold" fill="#f1f5f9">4  SAFETY GATES</text>
+<text x="918" y="272" font-family="sans-serif" font-size="19" fill="#94a3b8">Confidence >= 0.70</text>
+<text x="918" y="301" font-family="sans-serif" font-size="19" fill="#94a3b8">Draft scan (FA digits)</text>
+<text x="918" y="330" font-family="sans-serif" font-size="19" fill="#94a3b8">Doubtful spam -> human</text>
+<rect x="340" y="380" width="236" height="140" rx="18" fill="#131e33" stroke="#4ade80" stroke-width="2"/>
+<text x="366" y="422" font-family="sans-serif" font-size="22" font-weight="bold" fill="#f1f5f9">5  APPROVAL</text>
+<text x="366" y="462" font-family="sans-serif" font-size="19" fill="#94a3b8">Telegram buttons</text>
+<text x="366" y="491" font-family="sans-serif" font-size="19" fill="#94a3b8">Edit -> re-show</text>
+<text x="366" y="520" font-family="sans-serif" font-size="19" fill="#94a3b8">Token = exact draft</text>
+<rect x="616" y="380" width="236" height="140" rx="18" fill="#131e33" stroke="#38bdf8" stroke-width="2"/>
+<text x="642" y="422" font-family="sans-serif" font-size="22" font-weight="bold" fill="#f1f5f9">6  SEND CLAIM</text>
+<text x="642" y="462" font-family="sans-serif" font-size="19" fill="#94a3b8">Claim before send</text>
+<text x="642" y="491" font-family="sans-serif" font-size="19" fill="#94a3b8">Anti-duplicate</text>
+<text x="642" y="520" font-family="sans-serif" font-size="19" fill="#94a3b8">Channel node = trial</text>
+<rect x="892" y="380" width="324" height="140" rx="18" fill="#131e33" stroke="#fbbf24" stroke-width="2"/>
+<text x="918" y="422" font-family="sans-serif" font-size="22" font-weight="bold" fill="#f1f5f9">OPS LAYER</text>
+<text x="918" y="462" font-family="sans-serif" font-size="19" fill="#94a3b8">DLQ + backoff replay*</text>
+<text x="918" y="491" font-family="sans-serif" font-size="19" fill="#94a3b8">Daily report 09:00</text>
+<text x="918" y="520" font-family="sans-serif" font-size="19" fill="#94a3b8">Hourly health alert</text>
+<text x="64" y="600" font-family="sans-serif" font-size="20" font-weight="bold" fill="#f1f5f9">Nothing is sent without a human Approve on the exact draft shown.</text>
+<text x="64" y="640" font-family="sans-serif" font-size="18" fill="#94a3b8">3 n8n workflow JSON files (live import not yet tested) + tested local reference (mocks).</text></svg>
