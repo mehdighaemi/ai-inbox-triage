@@ -1,5 +1,9 @@
 # AI Inbox Triage — Claude drafts, a human approves, nothing auto-sends
 
+![Cover](docs/cover.png)
+
+**▶ [Watch the narrated demo](docs/demo.mp4)** — animated explainer with synthetic English voice-over and burned captions (not a screen recording, not a client result).
+
 **AI drafts, human sends.** An authenticated inbox webhook that validates
 and deduplicates each message, redacts PII (best-effort) and screens for
 prompt injection before Claude classifies it and drafts a reply, checks
